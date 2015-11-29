@@ -5,5 +5,6 @@ This wiki is super-new and needs a lot of work. If anything on the list piques y
 TODO:
  - Quickstart guide
  - Guides for building on various platforms
+ - Standard library documentation
  - Extending Arcadia (i.e. adding custom C functionality)
  - Embedding Arcadia
