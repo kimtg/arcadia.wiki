@@ -1,6 +1,6 @@
 Welcome to the Arcadia wiki!
 
-The List™
+TODO:
  - Quickstart guide
  - Guides for building on various platforms
  - Extending Arcadia (i.e. adding custom C functionality)
